@@ -3,8 +3,7 @@
 
 import React from "react";
 
-const VIDEO_PATH = "/videos/your-background-video.mp4";
-// IMPORTANT: Replace this with the actual path of your existing background video.
+const VIDEO_PATH = "/videos/background.mp4";
 
 const sections = [
   {
@@ -76,31 +75,26 @@ const interests = [
 
 const animals = [
   {
-    symbol: "🐍",
     name: "The Snake",
     meaning: "Transformation",
     description: "Transformation, renewal and the shedding of old identities."
   },
   {
-    symbol: "🦉",
     name: "The Owl",
     meaning: "Observation",
     description: "Wisdom, observation and the ability to perceive what others overlook."
   },
   {
-    symbol: "🐦‍⬛",
     name: "The Raven",
     meaning: "Mystery",
     description: "Mystery, intelligence and the unknown."
   },
   {
-    symbol: "🐆",
     name: "The Black Jaguar",
     meaning: "Silent Strength",
     description: "Independence, silent strength and power."
   },
   {
-    symbol: "🦅",
     name: "The Eagle",
     meaning: "Freedom",
     description: "Perspective, freedom, vision and the ability to see beyond the obvious."
@@ -130,7 +124,7 @@ export default function WhoIsLilithPage() {
   return (
     <main className="relative min-h-screen bg-[#020611] text-[#DCE5F5] overflow-hidden">
 
-      {/* EXISTING VIDEO BACKGROUND */}
+      {/* VIDEO BACKGROUND */}
       <div className="fixed inset-0 z-0 overflow-hidden">
         <video
           autoPlay
@@ -139,8 +133,10 @@ export default function WhoIsLilithPage() {
           playsInline
           preload="auto"
           className="absolute inset-0 w-full h-full object-cover"
+          aria-hidden="true"
         >
           <source src={VIDEO_PATH} type="video/mp4" />
+          Your browser does not support background video.
         </video>
 
         <div className="absolute inset-0 bg-[#020611]/65" />
@@ -168,7 +164,7 @@ export default function WhoIsLilithPage() {
             textShadow: "0 0 25px rgba(90,140,255,.4), 0 0 75px rgba(40,80,180,.3)"
           }}
         >
-          LILITH⚸
+          LILITH
         </h1>
 
         <div className="flex items-center justify-between w-full max-w-[340px] mt-10 text-[#B7C9E8]">
@@ -181,10 +177,6 @@ export default function WhoIsLilithPage() {
             Siren
           </span>
         </div>
-
-        <p className="mt-8 text-[10px] md:text-xs tracking-[0.45em] text-[#8FA6CB] uppercase">
-          The universe behind the name
-        </p>
 
         <div className="mt-20 text-[#8FA6CB] animate-bounce">
           <span className="text-2xl">↓</span>
@@ -239,6 +231,7 @@ export default function WhoIsLilithPage() {
               I recognise within myself rather than something I simply
               discovered through mythology.
             </p>
+
             <p>
               Whether understood spiritually, symbolically or through
               personal experience, Lilith represents a part of my identity
@@ -254,14 +247,21 @@ export default function WhoIsLilithPage() {
           <p className="text-[#789BCF] text-xs tracking-[0.4em] mb-4">
             08 / KNOWLEDGE
           </p>
+
           <h2 className="font-serif text-3xl md:text-5xl text-white mb-10">
             Education & Qualifications
           </h2>
 
           <div className="grid md:grid-cols-2 gap-5">
             <article className="border border-[#A9C3EB]/20 bg-[#050C1B]/60 backdrop-blur-md rounded-lg p-7">
-              <p className="text-[#91ACD8] text-xs tracking-[0.25em] mb-3">FORMAL EDUCATION</p>
-              <h3 className="text-white text-xl font-serif mb-4">Academic Background</h3>
+              <p className="text-[#91ACD8] text-xs tracking-[0.25em] mb-3">
+                FORMAL EDUCATION
+              </p>
+
+              <h3 className="text-white text-xl font-serif mb-4">
+                Academic Background
+              </h3>
+
               <ul className="space-y-4 text-[#D0D9E9]/80 leading-relaxed">
                 <li>Baccalaureate in Technical Mathematics, specialising in Civil Engineering.</li>
                 <li>Master's degree in English Linguistics.</li>
@@ -269,8 +269,14 @@ export default function WhoIsLilithPage() {
             </article>
 
             <article className="border border-[#A9C3EB]/20 bg-[#050C1B]/60 backdrop-blur-md rounded-lg p-7">
-              <p className="text-[#91ACD8] text-xs tracking-[0.25em] mb-3">INDEPENDENT STUDY</p>
-              <h3 className="text-white text-xl font-serif mb-4">Areas of Exploration</h3>
+              <p className="text-[#91ACD8] text-xs tracking-[0.25em] mb-3">
+                INDEPENDENT STUDY
+              </p>
+
+              <h3 className="text-white text-xl font-serif mb-4">
+                Areas of Exploration
+              </h3>
+
               <p className="text-[#D0D9E9]/80 leading-relaxed">
                 Psychology, including abnormal psychology and dark psychology,
                 web development, technology, programming and cybersecurity.
@@ -278,25 +284,34 @@ export default function WhoIsLilithPage() {
             </article>
 
             <article className="md:col-span-2 border border-[#A9C3EB]/20 bg-[#050C1B]/60 backdrop-blur-md rounded-lg p-7">
-              <p className="text-[#91ACD8] text-xs tracking-[0.25em] mb-3">CERTIFICATES & TRAINING</p>
-              <h3 className="text-white text-xl font-serif mb-5">Additional Qualifications</h3>
+              <p className="text-[#91ACD8] text-xs tracking-[0.25em] mb-3">
+                CERTIFICATES & TRAINING
+              </p>
+
+              <h3 className="text-white text-xl font-serif mb-5">
+                Additional Qualifications
+              </h3>
+
               <ul className="space-y-4 text-[#D0D9E9]/80 leading-relaxed">
                 <li>
                   <strong className="text-white">Taster Chakra Healing Practitioner</strong>
                   <br />
                   International Association of Therapists.
                 </li>
+
                 <li>
                   <strong className="text-white">Psychoanalytic and Jungian training</strong>
                   <br />
                   British psychotherapy training certificate.
                 </li>
+
                 <li>
                   <strong className="text-white">Professional training</strong>
                   <br />
                   Training through an internationally operating education and training provider.
                 </li>
               </ul>
+
               <p className="text-[#8FA6CB] text-xs mt-6 leading-relaxed">
                 Certificates and training are listed as educational qualifications;
                 they do not by themselves imply clinical licensure.
@@ -305,13 +320,17 @@ export default function WhoIsLilithPage() {
           </div>
 
           <div className="mt-12">
-            <h3 className="font-serif text-2xl text-white mb-5">My Future in Technology</h3>
+            <h3 className="font-serif text-2xl text-white mb-5">
+              My Future in Technology
+            </h3>
+
             <p className="text-[#D0D9E9]/85 leading-[2] text-lg">
               I am currently expanding my knowledge of programming and
               cybersecurity, with a long-term ambition of becoming a Robotics
               & Autonomous Systems Engineer specialising in Extreme Environment
               Exploration.
             </p>
+
             <p className="text-[#D0D9E9]/85 leading-[2] text-lg mt-5">
               I want to contribute to the development of autonomous robotic
               systems capable of exploring environments that are difficult,
@@ -326,9 +345,11 @@ export default function WhoIsLilithPage() {
           <p className="text-[#789BCF] text-xs tracking-[0.4em] mb-4">
             09 / PROFESSION
           </p>
+
           <h2 className="font-serif text-3xl md:text-5xl text-white mb-10">
             My Work
           </h2>
+
           <div className="space-y-6 text-[#D0D9E9]/85 text-lg leading-[2]">
             <p>
               Teaching has been one of the most consistent parts of my life.
@@ -337,15 +358,23 @@ export default function WhoIsLilithPage() {
               four years of teaching experience across different educational
               sectors.
             </p>
+
             <p>
               Teaching allows me to combine language, communication,
               creativity and an understanding of people. At the same time,
               I continue developing my future in technology, programming,
               cybersecurity and robotics.
             </p>
+
             <div className="border border-[#A9C3EB]/20 bg-[#050C1B]/60 p-7 rounded-lg">
-              <p className="text-[#91ACD8] text-xs tracking-[0.3em] mb-3">CURRENTLY DEVELOPING</p>
-              <h3 className="font-serif text-2xl text-white">An Upcoming Project</h3>
+              <p className="text-[#91ACD8] text-xs tracking-[0.3em] mb-3">
+                CURRENTLY DEVELOPING
+              </p>
+
+              <h3 className="font-serif text-2xl text-white">
+                An Upcoming Project
+              </h3>
+
               <p className="text-[#D0D9E9]/70 mt-3">
                 A new project is currently in development. More details will
                 be announced soon.
@@ -359,21 +388,25 @@ export default function WhoIsLilithPage() {
           <p className="text-[#789BCF] text-xs tracking-[0.4em] mb-4">
             10 / CURIOSITY
           </p>
+
           <h2 className="font-serif text-3xl md:text-5xl text-white mb-8">
             My Interests
           </h2>
+
           <div className="space-y-5 text-[#D0D9E9]/85 text-lg leading-[2]">
             <p>
               I have never been able to confine my curiosity to a single
               category. What connects my interests is not one particular
               subject, but a desire to understand what lies beneath the obvious.
             </p>
+
             <p>
               I am particularly fascinated by the intersection of seemingly
               unrelated disciplines, and by the possibilities that emerge
               when different fields of knowledge meet.
             </p>
           </div>
+
           <div className="flex flex-wrap gap-3 mt-10">
             {interests.map((interest) => (
               <span
@@ -391,20 +424,24 @@ export default function WhoIsLilithPage() {
           <p className="text-[#789BCF] text-xs tracking-[0.4em] mb-4">
             11 / VISUAL IDENTITY
           </p>
+
           <h2 className="font-serif text-3xl md:text-5xl text-white mb-10">
             My Aesthetic
           </h2>
+
           <div className="space-y-6 text-[#D0D9E9]/85 text-lg leading-[2]">
             <p>
               My aesthetic is alternative, but it refuses to remain within
               a single category. I move between Nu-Goth, Traditional Goth,
               Gothic and, occasionally, Boho.
             </p>
+
             <p>
               I am drawn to black, deep blue, cosmic darkness, eclipses,
               the moon, vintage elements, gothic architecture, sirens,
               vampires, snakes, shadows and ancient symbolism.
             </p>
+
             <p>
               I appreciate darkness when it feels elegant, mysterious
               and meaningful rather than exaggerated. To me, darkness is
@@ -419,9 +456,11 @@ export default function WhoIsLilithPage() {
           <p className="text-[#789BCF] text-xs tracking-[0.4em] mb-4">
             12 / PERSONAL SYMBOLISM
           </p>
+
           <h2 className="font-serif text-3xl md:text-5xl text-white mb-8">
             Spirit Animals
           </h2>
+
           <p className="text-[#D0D9E9]/85 leading-[2] text-lg mb-10">
             I see these animals as personal symbols and archetypes, each
             representing qualities and themes that resonate with my journey.
@@ -433,13 +472,14 @@ export default function WhoIsLilithPage() {
                 key={animal.name}
                 className="border border-[#A9C3EB]/20 bg-[#050C1B]/65 backdrop-blur-md rounded-lg p-7 hover:border-[#8CAFE8]/60 transition-all duration-500"
               >
-                <span className="text-4xl">{animal.symbol}</span>
-                <p className="text-[#91ACD8] text-xs tracking-[0.3em] uppercase mt-5 mb-2">
+                <p className="text-[#91ACD8] text-xs tracking-[0.3em] uppercase mb-2">
                   {animal.meaning}
                 </p>
+
                 <h3 className="font-serif text-2xl text-white mb-3">
                   {animal.name}
                 </h3>
+
                 <p className="text-[#D0D9E9]/75 leading-relaxed">
                   {animal.description}
                 </p>
@@ -453,9 +493,11 @@ export default function WhoIsLilithPage() {
           <p className="text-[#789BCF] text-xs tracking-[0.4em] mb-4">
             13 / COSMIC BLUEPRINT
           </p>
+
           <h2 className="font-serif text-3xl md:text-5xl text-white mb-8">
             My Zodiac
           </h2>
+
           <p className="text-[#D0D9E9]/85 text-lg leading-[2] mb-10">
             I enjoy exploring astrology as a symbolic language for
             understanding personality, tendencies, inner contrasts and
@@ -482,9 +524,11 @@ export default function WhoIsLilithPage() {
           <p className="text-[#789BCF] text-xs tracking-[0.4em] mb-4">
             14 / COMMUNICATION
           </p>
+
           <h2 className="font-serif text-3xl md:text-5xl text-white mb-8">
             Languages
           </h2>
+
           <p className="text-[#D0D9E9]/85 text-lg leading-[2] mb-10">
             Languages fascinate me because every language carries its own
             worldview, rhythm and way of expressing reality. Learning
@@ -497,7 +541,10 @@ export default function WhoIsLilithPage() {
                 key={language.name}
                 className="border border-[#A9C3EB]/20 bg-[#050C1B]/60 p-5 rounded-lg"
               >
-                <h3 className="font-serif text-xl text-white">{language.name}</h3>
+                <h3 className="font-serif text-xl text-white">
+                  {language.name}
+                </h3>
+
                 <p className="text-[#91ACD8] text-xs tracking-[0.2em] mt-2">
                   {language.status}
                 </p>
@@ -511,9 +558,11 @@ export default function WhoIsLilithPage() {
           <p className="text-[#789BCF] text-xs tracking-[0.4em] mb-4">
             15 / FICTION & INSPIRATION
           </p>
+
           <h2 className="font-serif text-3xl md:text-5xl text-white mb-10">
             Characters That Resonate With Me
           </h2>
+
           <div className="space-y-6 text-[#D0D9E9]/85 text-lg leading-[2]">
             <p>
               Some fictional characters fascinate me because of their
@@ -522,11 +571,13 @@ export default function WhoIsLilithPage() {
               Effy Stonem and Hannibal Lecter also represent the
               psychologically complex and darker characters I enjoy exploring.
             </p>
+
             <p>
               As for celebrity aesthetics and presence, Megan Fox is someone
               whose appearance and energy I find particularly captivating.
               And yes, she is my celebrity crush.
             </p>
+
             <p className="text-[#91ACD8] italic">
               These are fictional and aesthetic references that resonate
               with me; they do not mean I consider myself identical to
@@ -540,9 +591,11 @@ export default function WhoIsLilithPage() {
           <p className="text-[#789BCF] text-xs tracking-[0.4em] mb-4">
             16 / BEYOND THE AESTHETIC
           </p>
+
           <h2 className="font-serif text-3xl md:text-5xl text-white mb-10">
             My Personal Side
           </h2>
+
           <div className="space-y-6 text-[#D0D9E9]/85 text-lg leading-[2]">
             <p>
               I identify as aroace: aromantic and asexual. I also have
@@ -550,6 +603,7 @@ export default function WhoIsLilithPage() {
               influenced parts of my journey involving emotional boundaries,
               relationships, self-understanding and healing.
             </p>
+
             <p>
               However, I refuse to reduce myself to a diagnosis, a label
               or a difficult chapter of my life. My struggles are part
@@ -563,9 +617,11 @@ export default function WhoIsLilithPage() {
           <p className="text-[#789BCF] text-xs tracking-[0.4em] mb-4">
             17 / WHAT COMES NEXT
           </p>
+
           <h2 className="font-serif text-3xl md:text-5xl text-white mb-10">
             My Future
           </h2>
+
           <div className="space-y-6 text-[#D0D9E9]/85 text-lg leading-[2]">
             <p>
               Everything eventually comes back to one thing: creation.
@@ -573,6 +629,7 @@ export default function WhoIsLilithPage() {
               myself. I want to create, learn, build, explore, teach,
               write, design, experiment and connect seemingly unrelated worlds.
             </p>
+
             <p>
               I want to bring together the human and the technological,
               psychology and philosophy, mystery and science, the Earth
@@ -589,6 +646,7 @@ export default function WhoIsLilithPage() {
           <p className="text-[#789BCF] text-xs tracking-[0.4em] mb-6">
             THE FINAL CHAPTER
           </p>
+
           <h2 className="font-serif text-4xl md:text-6xl text-white mb-12">
             Why Lilith?
           </h2>
@@ -602,16 +660,19 @@ export default function WhoIsLilithPage() {
               towards reconstruction, and from darkness towards the wisdom
               hidden within it.
             </p>
+
             <p>
               Perhaps most importantly, she represents the transition
               from searching outside myself for answers to learning
               how to return to myself.
             </p>
+
             <p>
               I have been many versions of myself. Some I loved.
               Some I outgrew. Some I had to leave behind. Some broke me.
               Some saved me. And some are still waiting to be discovered.
             </p>
+
             <p>
               My journey is not about choosing light over darkness or
               darkness over light. It is about learning to hold both.
@@ -627,16 +688,17 @@ export default function WhoIsLilithPage() {
 
           <p
             className="text-4xl md:text-6xl text-white mt-8"
-            style={{ fontFamily: "'UnifrakturMaguntia', 'Old English Text MT', fantasy" }}
+            style={{
+              fontFamily: "'UnifrakturMaguntia', 'Old English Text MT', fantasy"
+            }}
           >
-            LILITH⚸
+            LILITH
           </p>
 
           <p className="text-[#91ACD8] text-xs tracking-[0.4em] mt-6">
             THE END IS ANOTHER BEGINNING
           </p>
         </section>
-
       </div>
 
       {/* TYPOGRAPHY & ANIMATIONS */}
