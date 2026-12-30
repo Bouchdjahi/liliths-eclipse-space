@@ -1,8 +1,10 @@
+
 'use client'
 
 import { useRouter } from 'next/navigation'
 import { motion } from 'framer-motion'
 import { useLanguage } from '@/context/LanguageContext'
+
 interface Platform {
   key: string
   titleEn: string
@@ -19,6 +21,7 @@ interface Platform {
 }
 
 // ---------- SVG ICONS ----------
+
 const TelegramIcon = ({ color }: { color: string }) => (
   <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
     <path
@@ -83,7 +86,26 @@ const TellonymIcon = ({ color }: { color: string }) => (
   </svg>
 )
 
+const SubstackIcon = ({ color }: { color: string }) => (
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+    <path
+      d="M4 3h16v2H4V3Zm0 4h16v2H4V7Zm0 4h16v10l-8-4.5L4 21V11Z"
+      fill={color}
+    />
+  </svg>
+)
+
+const KickIcon = ({ color }: { color: string }) => (
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+    <path
+      d="M4 3h7v6l5-6h6l-7 8 7 10h-7l-4-6-5 5v1H4V3Z"
+      fill={color}
+    />
+  </svg>
+)
+
 // ---------- DATA ----------
+
 const PLATFORMS: Platform[] = [
   {
     key: 'bot',
@@ -115,13 +137,13 @@ const PLATFORMS: Platform[] = [
   },
   {
     key: 'youtube',
-    titleEn: 'YouTube',
-    titleAr: 'يوتيوب',
+    titleEn: 'YouTube — Free Courses & Teachings',
+    titleAr: 'يوتيوب — الدورات المجانية والتعليم',
     handle: '@lilithseclipse',
-    descEn: 'Deep explanations, hypnosis sessions, and free courses — all in one place.',
-    descAr: 'شروحات معمّقة، جلسات تنويم، ودورات مجانية — كل ذلك في مكان واحد.',
-    buttonEn: 'Subscribe',
-    buttonAr: 'اشترك',
+    descEn: 'Explore all my free courses, hypnosis sessions, spiritual teachings, and educational content covering a wide range of topics.',
+    descAr: 'اكتشف جميع دوراتي المجانية، وجلسات التنويم، وتعاليمي الروحية والمحتوى التعليمي الذي يغطي مجموعة واسعة من المواضيع.',
+    buttonEn: 'Explore Free Courses',
+    buttonAr: 'اكتشف الدورات المجانية',
     href: 'https://www.youtube.com/@lilithseclipse',
     color: '#ff0033',
     glow: 'rgba(255, 0, 51, 0.6)',
@@ -184,6 +206,34 @@ const PLATFORMS: Platform[] = [
     Icon: LinkedInIcon,
   },
   {
+    key: 'substack',
+    titleEn: 'Substack — Articles & Publications',
+    titleAr: 'Substack — المقالات والمنشورات',
+    handle: '@lilithseclipse',
+    descEn: 'Explore my written articles, spiritual insights, reflections, and upcoming publications. A space for my thoughts, knowledge, and writings.',
+    descAr: 'اكتشف مقالاتي، ورؤاي الروحية، وتأملاتي، ومنشوراتي القادمة. مساحة أشارك فيها أفكاري ومعارفي وكتاباتي.',
+    buttonEn: 'Read My Articles',
+    buttonAr: 'اقرأ مقالاتي',
+    href: 'https://lilithseclipse.substack.com',
+    color: '#FF6719',
+    glow: 'rgba(255, 103, 25, 0.6)',
+    Icon: SubstackIcon,
+  },
+  {
+    key: 'kick',
+    titleEn: 'Kick — Live Streams',
+    titleAr: 'Kick — البث المباشر',
+    handle: '@lilithseclipse',
+    descEn: 'Join my live streams for discussions, teachings, conversations, and live sessions. Experience my world beyond written content.',
+    descAr: 'انضم إلى بثوثي المباشرة للنقاشات والتعليم والحوار والجلسات المباشرة. اكتشف عالمي بعيداً عن المحتوى المكتوب.',
+    buttonEn: 'Watch Live',
+    buttonAr: 'شاهد البث المباشر',
+    href: 'https://kick.com/lilithseclipse',
+    color: '#53FC18',
+    glow: 'rgba(83, 252, 24, 0.55)',
+    Icon: KickIcon,
+  },
+  {
     key: 'tellonym',
     titleEn: 'Anonymous Cosmic Questions (Tellonym)',
     titleAr: 'أسئلة كونية مجهولة (تيلونيم)',
@@ -210,7 +260,7 @@ export default function ContactPage() {
       backButton: 'BACK TO SPACE',
       securityTitle: 'CRITICAL SECURITY WARNING',
       securityWarning:
-        'I have NO other accounts on any other social platform. If you find any profile using my name, brand, or pictures anywhere else — it is NOT me. Please report them immediately to protect the community.',
+        'These are my only official accounts and platforms. Any other profile using my name, brand, or pictures without authorization is NOT me. Please report suspicious accounts to protect the community.',
       officialListTitle: 'My Only Official Cosmic Gateways:',
     },
     ar: {
@@ -219,21 +269,24 @@ export default function ContactPage() {
       backButton: 'العودة إلى الفضاء',
       securityTitle: 'تحذير أمني هام جداً',
       securityWarning:
-        'ليس لدي أي حسابات أخرى على أي منصة تواصل اجتماعي. إذا صادفت أي حساب يستخدم اسمي أو صوري في أي مكان آخر — فهو ليس أنا. يرجى الإبلاغ عنه فوراً لحماية الجميع.',
+        'هذه هي حساباتي ومنصاتي الرسمية الوحيدة. أي حساب آخر يستخدم اسمي أو علامتي أو صوري دون تصريح مني لا يمثلني. يرجى الإبلاغ عن الحسابات المشبوهة لحماية الجميع.',
       officialListTitle: 'بواباتي الرسمية والوحيدة:',
     },
   }
+
   const c = t[language]
 
   return (
     <div className="min-h-screen bg-[#02040a] text-gray-100 relative overflow-y-auto pb-16 selection:bg-cyan-500/30">
 
       {/* ===================== BACKGROUND ===================== */}
+
       <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
         <div className="absolute inset-0 bg-gradient-to-b from-[#01030a] via-[#04081a] to-[#01020a]" />
 
         {[...Array(140)].map((_, i) => {
           const hue = Math.random() < 0.5 ? '200' : '260'
+
           return (
             <div
               key={i}
@@ -253,6 +306,7 @@ export default function ContactPage() {
         })}
 
         <div className="absolute -top-40 -left-40 w-[500px] h-[500px] rounded-full bg-cyan-500/5 blur-[120px] animate-pulse" />
+
         <div
           className="absolute -bottom-40 -right-40 w-[500px] h-[500px] rounded-full bg-fuchsia-500/5 blur-[120px] animate-pulse"
           style={{ animationDelay: '2s' }}
@@ -260,7 +314,9 @@ export default function ContactPage() {
       </div>
 
       {/* ===================== NAV ===================== */}
+
       <div className="relative z-30 max-w-5xl mx-auto px-6 pt-6 flex justify-between items-center">
+
         <motion.button
           initial={{ opacity: 0, x: -10 }}
           animate={{ opacity: 1, x: 0 }}
@@ -278,9 +334,11 @@ export default function ContactPage() {
         >
           {language === 'en' ? 'العربية' : 'English'}
         </button>
+
       </div>
 
       {/* ===================== MAIN ===================== */}
+
       <div className="relative z-10 max-w-2xl mx-auto px-6 mt-10">
 
         <motion.div
@@ -301,13 +359,16 @@ export default function ContactPage() {
           >
             {c.title}
           </h1>
+
           <div className="w-32 h-px bg-gradient-to-r from-transparent via-cyan-400/60 to-transparent mx-auto mt-5" />
+
           <p className="text-cyan-300/50 text-[10px] tracking-[0.4em] uppercase mt-4">
             {c.subtitle}
           </p>
         </motion.div>
 
         <div className="space-y-6">
+
           {PLATFORMS.map((p, i) => {
             const title = language === 'en' ? p.titleEn : p.titleAr
             const desc = language === 'en' ? p.descEn : p.descAr
@@ -329,6 +390,7 @@ export default function ContactPage() {
                   border: `1px solid ${p.color}33`,
                 }}
               >
+
                 <style>{`
                   .neon-${p.key}:hover {
                     border-color: ${p.color}AA !important;
@@ -337,7 +399,11 @@ export default function ContactPage() {
                       0 0 60px ${p.color}40,
                       inset 0 0 30px ${p.color}15 !important;
                   }
-                  .neon-${p.key}:hover .corner { border-color: ${p.color} !important; }
+
+                  .neon-${p.key}:hover .corner {
+                    border-color: ${p.color} !important;
+                  }
+
                   .neon-${p.key}:hover .btn-neon {
                     background: ${p.color}25 !important;
                     border-color: ${p.color} !important;
@@ -345,21 +411,41 @@ export default function ContactPage() {
                     text-shadow: 0 0 12px ${p.color};
                     box-shadow: 0 0 20px ${p.glow};
                   }
+
                   .neon-${p.key}:hover .handle {
                     color: ${p.color} !important;
                     text-shadow: 0 0 10px ${p.color}88;
                   }
+
                   .neon-${p.key}:hover .icon-wrap {
                     border-color: ${p.color} !important;
                     box-shadow: 0 0 20px ${p.glow}, inset 0 0 12px ${p.color}33;
                   }
-                  .neon-${p.key}:hover .title-neon { color: ${p.color} !important; }
+
+                  .neon-${p.key}:hover .title-neon {
+                    color: ${p.color} !important;
+                  }
                 `}</style>
 
-                <span className="corner absolute top-2 left-2 w-3 h-3 border-l border-t transition-colors duration-500" style={{ borderColor: `${p.color}55` }} />
-                <span className="corner absolute top-2 right-2 w-3 h-3 border-r border-t transition-colors duration-500" style={{ borderColor: `${p.color}55` }} />
-                <span className="corner absolute bottom-2 left-2 w-3 h-3 border-l border-b transition-colors duration-500" style={{ borderColor: `${p.color}55` }} />
-                <span className="corner absolute bottom-2 right-2 w-3 h-3 border-r border-b transition-colors duration-500" style={{ borderColor: `${p.color}55` }} />
+                <span
+                  className="corner absolute top-2 left-2 w-3 h-3 border-l border-t transition-colors duration-500"
+                  style={{ borderColor: `${p.color}55` }}
+                />
+
+                <span
+                  className="corner absolute top-2 right-2 w-3 h-3 border-r border-t transition-colors duration-500"
+                  style={{ borderColor: `${p.color}55` }}
+                />
+
+                <span
+                  className="corner absolute bottom-2 left-2 w-3 h-3 border-l border-b transition-colors duration-500"
+                  style={{ borderColor: `${p.color}55` }}
+                />
+
+                <span
+                  className="corner absolute bottom-2 right-2 w-3 h-3 border-r border-b transition-colors duration-500"
+                  style={{ borderColor: `${p.color}55` }}
+                />
 
                 <div
                   className="absolute inset-0 rounded-2xl pointer-events-none opacity-40 transition-opacity duration-500 group-hover:opacity-100"
@@ -369,7 +455,9 @@ export default function ContactPage() {
                 />
 
                 <div className="relative flex flex-col sm:flex-row sm:items-center justify-between gap-4 z-10">
+
                   <div className="flex items-start gap-4 flex-1">
+
                     <div
                       className="icon-wrap shrink-0 w-12 h-12 rounded-full border flex items-center justify-center transition-all duration-500"
                       style={{
@@ -382,19 +470,30 @@ export default function ContactPage() {
                     </div>
 
                     <div className="flex-1">
-                      <h3 className="title-neon text-lg font-light transition-colors duration-500" style={{ color: '#d7deec' }}>
+
+                      <h3
+                        className="title-neon text-lg font-light transition-colors duration-500"
+                        style={{ color: '#d7deec' }}
+                      >
                         {title}
                       </h3>
-                      <p className="handle font-mono text-xs mt-1 transition-all duration-500" style={{ color: `${p.color}99` }}>
+
+                      <p
+                        className="handle font-mono text-xs mt-1 transition-all duration-500"
+                        style={{ color: `${p.color}99` }}
+                      >
                         {p.handle}
                       </p>
+
                       <p className="text-gray-400 text-sm mt-2 leading-relaxed font-light">
                         {desc}
                       </p>
+
                     </div>
                   </div>
 
                   <div className="shrink-0 text-center sm:text-right">
+
                     <span
                       className="btn-neon inline-block text-xs px-4 py-2 rounded-xl border transition-all duration-500 font-medium"
                       style={{
@@ -405,12 +504,17 @@ export default function ContactPage() {
                     >
                       {button} →
                     </span>
+
                   </div>
                 </div>
+
               </motion.a>
             )
           })}
+
         </div>
+
+        {/* ===================== SECURITY WARNING ===================== */}
 
         <motion.div
           initial={{ opacity: 0 }}
@@ -423,12 +527,14 @@ export default function ContactPage() {
             boxShadow: '0 0 40px rgba(220, 38, 38, 0.15)',
           }}
         >
+
           <span className="absolute top-2 left-2 w-3 h-3 border-l border-t border-red-500/60" />
           <span className="absolute top-2 right-2 w-3 h-3 border-r border-t border-red-500/60" />
           <span className="absolute bottom-2 left-2 w-3 h-3 border-l border-b border-red-500/60" />
           <span className="absolute bottom-2 right-2 w-3 h-3 border-r border-b border-red-500/60" />
 
           <div className="flex items-center gap-3 mb-3 border-b border-red-900/50 pb-3">
+
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
               <path
                 d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"
@@ -438,35 +544,55 @@ export default function ContactPage() {
               />
               <path d="M12 8v4M12 16h.01" stroke="#ef4444" strokeWidth="1.6" strokeLinecap="round" />
             </svg>
+
             <h4 className="text-red-400 text-xs tracking-[0.25em] font-semibold uppercase">
               {c.securityTitle}
             </h4>
+
           </div>
+
           <p className="text-red-200/80 text-sm leading-relaxed font-light mb-4">
             {c.securityWarning}
           </p>
 
           <div className="text-[11px] font-mono text-zinc-400 space-y-1.5 bg-black/40 p-4 rounded-xl border border-red-900/40">
-            <p className="text-zinc-300 mb-2 font-sans">{c.officialListTitle}</p>
+
+            <p className="text-zinc-300 mb-2 font-sans">
+              {c.officialListTitle}
+            </p>
+
             <p className="text-cyan-400/90">Telegram Bot — @lilithseclipsebot</p>
             <p className="text-sky-400/90">Telegram (Bookings) — @xlilithec</p>
-            <p className="text-pink-400/90">TikTok — @liliths.eclipse</p>
-            <p className="text-rose-400/90">Instagram — @liliths_eclipse</p>
             <p className="text-red-400/90">YouTube — @lilithseclipse</p>
+            <p className="text-pink-400/90">Instagram — @liliths_eclipse</p>
+            <p className="text-pink-400/90">TikTok — @liliths.eclipse</p>
             <p className="text-zinc-200/90">X (Twitter) — @lilithseclipse1</p>
             <p className="text-blue-400/90">LinkedIn — lilithseclipse</p>
+            <p className="text-orange-400/90">Substack — @lilithseclipse</p>
+            <p className="text-green-400/90">Kick — @lilithseclipse</p>
             <p className="text-purple-400/90">Tellonym — liliths.ecilipse</p>
+
           </div>
+
         </motion.div>
 
       </div>
 
+      {/* ===================== ANIMATIONS ===================== */}
+
       <style>{`
         @keyframes twinkle {
-          0%, 100% { opacity: 0.15; transform: scale(1); }
-          50% { opacity: 0.85; transform: scale(1.25); }
+          0%, 100% {
+            opacity: 0.15;
+            transform: scale(1);
+          }
+          50% {
+            opacity: 0.85;
+            transform: scale(1.25);
+          }
         }
       `}</style>
+
     </div>
   )
 }
