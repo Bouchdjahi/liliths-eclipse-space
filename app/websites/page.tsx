@@ -22,11 +22,11 @@ const CONTENT = {
       },
       {
         id: 'free-courses',
-        title: "LILITH'S ECLIPSE — FREE COURSES",
+        title: "LILITH'S ECLIPSE — FREE EDUCATIONAL PLATFORM",
         subtitle: 'Explore. Learn. Discover your inner world.',
         description: "Welcome to my educational platform, where you can explore a collection of completely free courses and learning materials covering spirituality, spiritual connections, shadow work, inner healing, energy studies, self-awareness and the spiritual journey. This platform is a space I created to share knowledge, ideas and educational content with everyone interested in exploring these subjects. You can access the free courses and educational materials directly through the platform.",
         url: 'https://liliths-eclipse-platform.pages.dev/',
-        tags: ['Free Courses', 'Spirituality', 'Shadow Work', 'Energy Studies', 'Inner Journey'],
+        tags: ['Educational Platform', 'Free Courses', 'Spirituality', 'Shadow Work', 'Energy Studies', 'Inner Journey'],
       },
       {
         id: 'services',
@@ -57,11 +57,11 @@ const CONTENT = {
       },
       {
         id: 'free-courses',
-        title: 'منصة ليليث إكليبس — الدورات المجانية',
+        title: 'منصة ليليث إكليبس التعليمية — الدورات المجانية',
         subtitle: 'اكتشفي. تعلّمي. تعمّقي في عالمك الداخلي.',
         description: 'مرحباً بكِ في منصتي التعليمية، حيث يمكنك استكشاف مجموعة من الدورات والمواد التعليمية المجانية بالكامل، والتي تتناول الروحانيات، والعلاقات الروحية، وعمل الظل، والتشافي الداخلي، وعلوم الطاقة، والوعي بالذات، والرحلة الروحية. أنشأت هذه المنصة لتكون مساحة أشارك فيها المعرفة والأفكار والمحتوى التعليمي مع كل من يرغب في استكشاف هذه المجالات والتعمق فيها. يمكنك الوصول إلى الدورات المجانية والمواد التعليمية مباشرة عبر المنصة.',
         url: 'https://liliths-eclipse-platform.pages.dev/',
-        tags: ['دورات مجانية', 'الروحانيات', 'عمل الظل', 'علوم الطاقة', 'الرحلة الداخلية'],
+        tags: ['منصة تعليمية', 'دورات مجانية', 'الروحانيات', 'عمل الظل', 'علوم الطاقة', 'الرحلة الداخلية'],
       },
       {
         id: 'services',
